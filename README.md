@@ -1,3 +1,25 @@
+# OMML Formula Skill 🧮 | OMML 公式 Skill
+
+[English](#english) | [中文](#中文)
+
+---
+
+<a id="english"></a>
+## English
+
+An Agent Skill that converts LaTeX formulas into **editable Office Math (OMML)** for Word / PowerPoint — not screenshots or garbled text.
+
+### When to use
+
+- Convert LaTeX formulas to native Word/PowerPoint equations
+- Make formulas editable (not image-based) in Office documents
+- Migrate LaTeX-rendered formulas into Office Math format
+
+---
+
+<a id="中文"></a>
+## 中文
+
 # OMML Formula Skill 🧮
 
 > 把 LaTeX 公式变成 **Word / PowerPoint 里可编辑的 Office Math**，而不是截图或乱码。
