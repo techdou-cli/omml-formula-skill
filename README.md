@@ -1,5 +1,20 @@
 # OMML Formula Skill 🧮 | OMML 公式 Skill
 
+<!-- techdou-show:begin -->
+
+![OMML Formula Skill — 在办公文档里直接编辑公式](.github/readme/techdou-show.webp)
+
+把 LaTeX 公式转换为 Word 或 PowerPoint 中可编辑的原生公式，并检查替换后的文档里是否还有占位符。
+
+[查看公式输入样例](examples/formulas.json)
+
+**可以这样问**
+
+> 把这些 LaTeX 公式填到这份 PowerPoint 的占位处，做成可以直接编辑的公式。
+
+<!-- techdou-show:end -->
+
+
 [English](#english) | [中文](#中文)
 
 ---
